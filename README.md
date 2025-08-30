@@ -1,2 +1,3 @@
 # nlp-demo
-Demo implementations of NLP algorithms
+
+Demo implementations of NLP algorithms.
